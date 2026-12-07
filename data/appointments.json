@@ -1,0 +1,22 @@
+[
+  {
+    "id": "apt-demo-1",
+    "confirmationId": "CGC-4821",
+    "patientName": "Aarav Sharma",
+    "date": "2026-12-07",
+    "timeSlot": "9:00 AM",
+    "reason": "Routine Dental Cleaning & Exam",
+    "status": "Confirmed",
+    "createdAt": "2026-12-07T01:01:47.184Z"
+  },
+  {
+    "id": "apt-demo-2",
+    "confirmationId": "CGC-7194",
+    "patientName": "Priya Verma",
+    "date": "2026-12-07",
+    "timeSlot": "1:00 PM",
+    "reason": "Porcelain Crown Consultation",
+    "status": "Confirmed",
+    "createdAt": "2026-12-07T01:01:47.184Z"
+  }
+]

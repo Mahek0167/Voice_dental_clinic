@@ -1,0 +1,6 @@
+{
+  "name": "Apex Wellness & Dental Clinic",
+  "description": "Real-time AI voice receptionist and live appointment scheduling dashboard for Apex Wellness & Dental Clinic.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
